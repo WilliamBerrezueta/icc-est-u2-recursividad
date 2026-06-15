@@ -1,11 +1,16 @@
 public class App {
     public static void main(String[] args) throws Exception {
+        System.out.println();
+        System.out.println("Ejercicios de recursividad");
+        System.out.println();
+        System.out.println("Ejercicio 1");
         System.out.println("Suma consecutiva del 1 al 5:");
         int resultado = runEjercicioUno(5);
         System.out.println(resultado);
 
         System.out.println();
         System.out.println("Ejercicio 2");
+        System.out.println("Potencia de 2 elevado a la 40:");
         long resultadoDos = runEjercicioDos(2, 40);       
         System.out.println(resultadoDos);
     }
